@@ -22,6 +22,8 @@ Linear Regression의 학습 최적화 과정의 구성요소를 크게 가설(hy
 [Linear Regression(1)](https://blog.naver.com/pdc222/220797067368) <br />
 [Linear Regression(2)](https://blog.naver.com/pdc222/220803090595) 
 
+
+### [구현 notebook 링크](https://github.com/HOLAAI/intuition_learning/blob/master/multiple_linear_regression.ipynb)
  
 
  
