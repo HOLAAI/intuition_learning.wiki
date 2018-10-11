@@ -20,5 +20,5 @@ classification 문제에 맞는 아래와 같은 수식을 사용한다. <br />
 
 
 
-   
+### [구현소스 링크](https://github.com/HOLAAI/intuition_learning/blob/master/LogisticRegression.ipynb)   
  
