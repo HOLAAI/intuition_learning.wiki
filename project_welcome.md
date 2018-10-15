@@ -20,7 +20,9 @@
   - basic <br />
     [linear regression](https://github.com/HOLAAI/intuition_learning/wiki/LinearRegression) <br />
     [logistic regression](https://github.com/HOLAAI/intuition_learning/wiki/LogisticRegression) <br />
-    inaccurate neural network <br />
+    [inaccurate neural network](https://github.com/HOLAAI/intuition_learning/wiki/inaccurate_neural_network) <br />
+
+
   
   - application 
 
