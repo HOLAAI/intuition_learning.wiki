@@ -10,5 +10,5 @@ inaccurate 이라는 키워드가 붙은 이유는 의도적으로 처음구현�
 - bais는 input layer 와 hidden layer 사이에만 주었다. 다른 이유는 없고 구현하다보니 이렇게 되었다. 일반적으로 bais 를 주는 방법은 자료들을 찾아보면 hidden layer 별로 각각 bais를 주는 방식인것 같다. 여기서도 그렇게 구현이 되었다. 하지만 layer 별로 공통 bais를 주는 변형 같은것도 구현할 수 있을것 같다. 만약 hidden layer 와 output layer에도 bais를 설정하려면 hidden layer 출력 값의 앞열에 1개의 열을 추가 하고 1로 설정 하고 W2 가중치 값을 l개의 행을 추가하여 초기화 한후 학습시키면 될것이다.   
 
 
-### [구현 notebook](https://github.com/HOLAAI/intuition_learning/blob/master/unaccurate_neural_network.ipynb)
+### [구현 notebook링크](https://github.com/HOLAAI/intuition_learning/blob/master/unaccurate_neural_network.ipynb)
 
