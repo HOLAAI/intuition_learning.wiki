@@ -23,7 +23,10 @@
     [inaccurate neural network](https://github.com/HOLAAI/intuition_learning/wiki/inaccurate_neural_network) <br />
 
 
-  
+  - 리뷰 <br />
+    [vanilla RNN 코드리뷰](https://blog.naver.com/pdc222/221392083706)
+     
+
   - application 
 
 
