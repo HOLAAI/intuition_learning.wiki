@@ -24,7 +24,8 @@
 
 
   - 리뷰 <br />
-    [vanilla RNN 코드리뷰](https://blog.naver.com/pdc222/221392083706)
+    [vanilla RNN 코드리뷰](https://blog.naver.com/pdc222/221392083706)  <br />
+    [vanilla LSTM Backword 리뷰](https://blog.naver.com/pdc222/221466954641)
      
 
   - application 
