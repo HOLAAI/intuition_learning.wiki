@@ -29,7 +29,7 @@
      
 
   - application <br />
-    tensorflow 이용 프로젝트 
+    tensorflow(keras) 이용 프로젝트 
   
 
 
