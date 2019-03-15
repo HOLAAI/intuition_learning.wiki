@@ -28,7 +28,9 @@
     [vanilla LSTM Backword 리뷰](https://blog.naver.com/pdc222/221466954641)
      
 
-  - application 
+  - application <br />
+    tensorflow 이용 프로젝트 
+  
 
 
 ### Notes
