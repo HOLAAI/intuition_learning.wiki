@@ -17,5 +17,4 @@ tensorflow 공식사이트 튜토리얼과 가이드 학습
 
 
 **지원방법 :** <br />
-아래의 지원하기 링크로 지원 <br />
-[지원하기](https://goo.gl/forms/Ci67Z3utWXetRN8B2)
+지원마감
